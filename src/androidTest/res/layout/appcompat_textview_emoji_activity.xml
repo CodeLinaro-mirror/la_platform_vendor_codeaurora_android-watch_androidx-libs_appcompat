@@ -27,18 +27,18 @@
             android:orientation="vertical">
 
         <androidx.appcompat.widget.AppCompatTextView
-            android:id="@+id/text_view_emoji_default"
+            android:id="@+id/emoji_default"
             android:layout_width="match_parent"
             android:layout_height="wrap_content" />
 
         <androidx.appcompat.widget.AppCompatTextView
-            android:id="@+id/text_view_emoji_enabled"
+            android:id="@+id/emoji_enabled"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             app:emojiCompatEnabled="true" />
 
         <androidx.appcompat.widget.AppCompatTextView
-            android:id="@+id/text_view_emoji_disabled"
+            android:id="@+id/emoji_disabled"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             app:emojiCompatEnabled="false" />
