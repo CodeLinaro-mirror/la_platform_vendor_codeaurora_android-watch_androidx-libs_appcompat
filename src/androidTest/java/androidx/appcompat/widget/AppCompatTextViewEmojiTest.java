@@ -29,14 +29,4 @@ public class AppCompatTextViewEmojiTest
     public AppCompatTextViewEmojiTest() {
         super(AppCompatTextViewEmojiActivity.class);
     }
-
-    @Override
-    boolean isEmojiCompatEnabled(AppCompatTextView view) {
-        return view.isEmojiCompatEnabled();
-    }
-
-    @Override
-    void setEmojiCompatEnabled(AppCompatTextView view, boolean isEnabled) {
-        view.setEmojiCompatEnabled(isEnabled);
-    }
 }
