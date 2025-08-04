@@ -12,6 +12,10 @@
      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
      See the License for the specific language governing permissions and
      limitations under the License.
+
+     Changes from Qualcomm Technologies, Inc. are provided under the following license:
+     Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+     SPDX-License-Identifier: BSD-3-Clause-Clear
 -->
 
 <resources>
@@ -120,4 +124,10 @@
     <dimen name="abc_star_big">48dp</dimen>
     <dimen name="abc_star_medium">36dp</dimen>
     <dimen name="abc_star_small">16dp</dimen>
+
+    <dimen name="size_4">4dp</dimen>
+    <dimen name="size_16">16dp</dimen>
+    <dimen name="size_24">24dp</dimen>
+    <dimen name="size_36">36dp</dimen>
+    <dimen name="size_48">48dp</dimen>
 </resources>

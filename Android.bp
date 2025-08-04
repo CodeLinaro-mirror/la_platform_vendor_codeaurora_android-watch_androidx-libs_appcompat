@@ -1,0 +1,40 @@
+android_library {
+    name: "androidx.qti.appcompat",
+    srcs: [
+        "src/main/**/*.java",
+        "src/main/**/*.kt"
+    ],
+    resource_dirs: [
+        "src/main/res",
+    ],
+    sdk_version: "34",
+    min_sdk_version: "21",
+    manifest: "AndroidManifest.xml",
+    use_resource_processor: true,
+    static_libs: [
+        "androidx.activity_activity",
+        "androidx.recyclerview_recyclerview",
+        "androidx.annotation_annotation",
+        "androidx.appcompat_appcompat-resources",
+        "androidx.collection_collection",
+        "androidx.core_core",
+        "androidx.core_core-ktx",
+        "androidx.cursoradapter_cursoradapter",
+        "androidx.drawerlayout_drawerlayout",
+        "androidx.emoji2_emoji2",
+        "androidx.emoji2_emoji2-views-helper",
+        "androidx.fragment_fragment",
+        "androidx.lifecycle_lifecycle-runtime",
+        "androidx.lifecycle_lifecycle-viewmodel",
+        "androidx.profileinstaller_profileinstaller",
+        "androidx.resourceinspection_resourceinspection-annotation",
+        "androidx.savedstate_savedstate",
+        "kotlin-stdlib",
+    ],
+    aaptflags: ["--no-resource-deduping"],
+    visibility:["//visibility:public"],
+    optimize: {
+        proguard_flags_files: ["proguard-rules.pro"],
+        enabled:false,
+    },
+}
